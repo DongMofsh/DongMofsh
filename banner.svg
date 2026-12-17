@@ -4,12 +4,16 @@
       <stop offset="0" stop-color="#0d1117"/>
       <stop offset="1" stop-color="#161b22"/>
     </linearGradient>
-    <!-- 渐变色缓慢流动，文字本身始终可见 -->
+    <!-- 渐变色缓慢流动 -->
     <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#58a6ff"/>
       <stop offset="1" stop-color="#3fb950"/>
       <animate attributeName="x1" values="0;-1;0" dur="6s" repeatCount="indefinite"/>
       <animate attributeName="x2" values="1;0;1" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#58a6ff" stop-opacity="1"/>
     </linearGradient>
   </defs>
 
@@ -24,7 +28,19 @@
     <circle cx="790" cy="190" r="2.5"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.8s" repeatCount="indefinite"/></circle>
   </g>
 
+  <!-- 标题：始终完整可见 -->
   <text x="60" y="108" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="44" font-weight="700" fill="url(#acc)">Hi, I'm Domo</text>
 
-  <text x="60" y="158" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#8b949e">全栈开发 · PHP · Vue · Node.js · Linux</text>
+  <!-- 光标：在标题末尾闪烁 -->
+  <rect x="388" y="72" width="4" height="46" fill="#58a6ff">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- 进度线：从左到右推进后循环 -->
+  <rect x="60" y="126" width="330" height="3" rx="1.5" fill="#21262d"/>
+  <rect x="60" y="126" width="0" height="3" rx="1.5" fill="url(#bar)">
+    <animate attributeName="width" values="0;330;330" keyTimes="0;0.8;1" dur="4s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="60" y="168" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#8b949e">全栈开发 · PHP · Vue · Node.js · Linux</text>
 </svg>
