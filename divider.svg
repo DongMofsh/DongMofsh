@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="60" viewBox="0 0 900 60">
+  <defs>
+    <linearGradient id="rb" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
+      <stop offset="0" stop-color="#ff6ec7"/>
+      <stop offset="0.25" stop-color="#ffb86c"/>
+      <stop offset="0.5" stop-color="#50fa7b"/>
+      <stop offset="0.75" stop-color="#8be9fd"/>
+      <stop offset="1" stop-color="#bd93f9"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="-900 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <path d="M0 30 Q112 8 225 30 T450 30 T675 30 T900 30 T1125 30 T1350 30 T1575 30 T1800 30" fill="none" stroke="url(#rb)" stroke-width="3"/>
+    <path d="M0 40 Q112 22 225 40 T450 40 T675 40 T900 40 T1125 40 T1350 40 T1575 40 T1800 40" fill="none" stroke="url(#rb)" stroke-width="1.5" opacity="0.5"/>
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="5s" repeatCount="indefinite"/>
+  </g>
+</svg>
