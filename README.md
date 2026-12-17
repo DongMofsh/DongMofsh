@@ -1,4 +1,4 @@
-![Domo banner](assets/banner.svg)
+![Domo banner](https://github.com/DongMofsh/DongMofsh/blob/main/banner.svg)
 
 ## 关于我
 
