@@ -1,67 +1,48 @@
+![Domo banner](assets/banner.svg)
 
-###  Hi there 👋 🙂 I'm Domo.
-[![163 邮箱](https://img.shields.io/badge/-163%20Mail-FC1F1F?style=plastic&link=mailto:13022124279@163.com)](mailto:13022124279@163.com)
-<!--
-**DongMofsh/DongMofsh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
+## 关于我
 
-- 🚀 I use daily:
-  [![PHP](https://img.shields.io/badge/-PHP-7A1FA2?logo=php&logoColor=177be3)]()
-  [![JavaScript](https://img.shields.io/badge/JavaScript-000000?logo=JavaScript&logoColor=FFCA28)]()
-  [![Vue](https://img.shields.io/badge/Vue.js-35495E?logo=vue.js&logoColor=4FC08D)](https://www.fengleader.cn)
-  [![Git](https://img.shields.io/badge/-Git-red?logo=git&logoColor=FF7043)]()
-  [![Nginx](https://img.shields.io/badge/-Nginx-F6C915?logo=nginx&logoColor=029137)]()
-  [![Postman](https://img.shields.io/badge/-Postman-7A1FA2?logo=postman&logoColor=FC8019)]()
-  [![ApiFox](https://img.shields.io/badge/-ApiFox-7A1AA2?logo=ApiFox&logoColor=FC8666)]()
+- 全栈开发，后端主要用 **PHP**，前端用 **Vue** 和 **JavaScript**。
+- 关注的事：可维护的代码、写清楚的接口文档、上线后能稳定跑的服务。
+- 当前在做：_（在这里写你正在做的项目）_
 
-- 🔧 I use Tools:
-  [![Stack Overflow](https://img.shields.io/badge/Stack-Overflow-7A1FA2?logo=Stack-Overflow&logoColor=177be3)]()
-  [![ChatGpt](https://img.shields.io/badge/ChatGpt-c51212?logo=ChatGpt&logoColor=FFCA28)]()
+## 技术栈
 
-- 🫠 Temporary demo :  
-- [Demo](https://www.fengleader.cn)  
-- [ChatGpt](https://www.fengleader.cn/chatgpt)  特改的Get请求 已过期 删除
-- [ChatGpt(PHP版)](https://github.com/DongMofsh/DongMofsh/blob/main/index.php)
-  
-  
-  
-<table>
-  <tr>
-    <td valign="top" style="width:800px">
-      
-  
-#### Frontend    
-      
-<div align="left">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/jquery.png" alt="jQuery" height="50" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/vuejs-original-wordmark.svg" alt="Vue.js" height="50" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/webpack-original.svg" alt="Webpack" height="50" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" />
-</div>
-      
-      
-#### Backend
-<div align="left">
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/php-original.svg" alt="PHP" height="50" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" />
-<img style="margin: 10px" src="https://www.apache.org/images/SupportApache-small.png" alt="Apache" height="50" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nginx-original.svg" alt="Nginx" height="50" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="50" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/redis-original-wordmark.svg" alt="Redis" height="50" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/rabbitmq-icon.svg" alt="Rabbitmq" height="50" />
-  
-  
-</div>
+**前端**
 
-  </td>
-</tr>
-</table>
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-<a href="https://github.com/Domo">
-<img src="https://count.getloli.com/get/@:Domo" alt="Domo"></a>
+**后端 / 数据**
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+
+**运维 / 工具**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![ApiFox](https://img.shields.io/badge/ApiFox-7A1AA2?style=for-the-badge)
+
+## 联系我
+
+[![GitHub](https://img.shields.io/badge/GitHub-Domo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Domo)
+[![Email](https://img.shields.io/badge/邮箱-13022124279@163.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:13022124279@163.com)
+[![Demo](https://img.shields.io/badge/Demo-fengleader.cn-2F7D6D?style=for-the-badge)](https://www.fengleader.cn)
+
+---
+
+![Profile views](https://count.getloli.com/get/@:Domo)
