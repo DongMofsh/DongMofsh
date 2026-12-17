@@ -55,7 +55,7 @@
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![ApiFox](https://img.shields.io/badge/ApiFox-7A1AA2?style=for-the-badge)
 
-![divider](assets/divider.svg)
+![divider](https://github.com/DongMofsh/DongMofsh/blob/main/divider.svg)
 
 ## 📌 代表项目
 
@@ -65,7 +65,7 @@
 | _项目名称 2_ | Go, Redis | _一句话说明它做什么、解决了什么问题_ |
 | _项目名称 3_ | React, Python | _一句话说明它做什么、解决了什么问题_ |
 
-![divider](assets/divider.svg)
+![divider](https://github.com/DongMofsh/DongMofsh/blob/main/divider.svg)
 
 ## 📫 联系我
 
