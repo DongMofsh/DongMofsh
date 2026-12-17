@@ -1,46 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
   <defs>
+    <!-- 流动的彩虹渐变（spreadMethod=repeat 保证循环无缝） -->
+    <linearGradient id="rainbow" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
+      <stop offset="0" stop-color="#ff6ec7"/>
+      <stop offset="0.25" stop-color="#ffb86c"/>
+      <stop offset="0.5" stop-color="#50fa7b"/>
+      <stop offset="0.75" stop-color="#8be9fd"/>
+      <stop offset="1" stop-color="#bd93f9"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="-900 0" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1117"/>
-      <stop offset="1" stop-color="#161b22"/>
+      <stop offset="0" stop-color="#0b0f19"/>
+      <stop offset="1" stop-color="#1a1033"/>
     </linearGradient>
-    <!-- 渐变色缓慢流动 -->
-    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#58a6ff"/>
-      <stop offset="1" stop-color="#3fb950"/>
-      <animate attributeName="x1" values="0;-1;0" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="1;0;1" dur="6s" repeatCount="indefinite"/>
-    </linearGradient>
-    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#58a6ff" stop-opacity="0"/>
-      <stop offset="1" stop-color="#58a6ff" stop-opacity="1"/>
-    </linearGradient>
+
+    <radialGradient id="glowA">
+      <stop offset="0" stop-color="#bd93f9" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#bd93f9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB">
+      <stop offset="0" stop-color="#50fa7b" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#50fa7b" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
   </defs>
 
-  <rect width="900" height="220" rx="12" fill="url(#bg)"/>
+  <!-- 背景 -->
+  <rect width="900" height="260" rx="18" fill="url(#bg)"/>
 
-  <!-- 右侧装饰：闪烁的点 -->
-  <g fill="#58a6ff">
-    <circle cx="760" cy="60" r="3"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/></circle>
-    <circle cx="810" cy="100" r="2.5"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
-    <circle cx="850" cy="150" r="3"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.6s" repeatCount="indefinite"/></circle>
-    <circle cx="720" cy="150" r="2"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
-    <circle cx="790" cy="190" r="2.5"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.8s" repeatCount="indefinite"/></circle>
+  <!-- 漂移的光晕 -->
+  <circle cx="150" cy="60" r="140" fill="url(#glowA)">
+    <animate attributeName="cx" values="150;230;150" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="780" cy="200" r="150" fill="url(#glowB)">
+    <animate attributeName="cy" values="200;150;200" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- 流动的彩色描边 -->
+  <rect x="6" y="6" width="888" height="248" rx="16" fill="none" stroke="url(#rainbow)" stroke-width="2" stroke-dasharray="40 14">
+    <animate attributeName="stroke-dashoffset" from="0" to="-540" dur="8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- 浮动的粒子 -->
+  <g>
+    <circle cx="740" cy="50" r="3" fill="#ff6ec7"><animate attributeName="cy" values="50;30;50" dur="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="820" cy="95" r="2.5" fill="#8be9fd"><animate attributeName="cy" values="95;75;95" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.2;1" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="865" cy="60" r="2" fill="#ffb86c"><animate attributeName="cy" values="60;42;60" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.4;1;0.4" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="700" cy="130" r="2.5" fill="#50fa7b"><animate attributeName="cy" values="130;112;130" dur="3.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.3;1" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="845" cy="170" r="3" fill="#bd93f9"><animate attributeName="cy" values="170;150;170" dur="2.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.3;1;0.3" dur="2.9s" repeatCount="indefinite"/></circle>
   </g>
 
-  <!-- 标题：始终完整可见 -->
-  <text x="60" y="108" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="44" font-weight="700" fill="url(#acc)">Hi, I'm Domo</text>
+  <!-- 标题：彩色发光层 + 彩色主层 -->
+  <text x="60" y="118" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="56" font-weight="700" fill="url(#rainbow)" filter="url(#blur)" opacity="0.6">Hi, I'm Domo</text>
+  <text x="60" y="118" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="56" font-weight="700" fill="url(#rainbow)">Hi, I'm Domo</text>
 
-  <!-- 光标：在标题末尾闪烁 -->
-  <rect x="388" y="72" width="4" height="46" fill="#58a6ff">
-    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
-  </rect>
+  <!-- 轮换的副标题：三句依次淡入淡出，循环 9 秒 -->
+  <text x="60" y="170" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="22" fill="#f8f8f2" opacity="1">
+    全栈开发者 · PHP / Go / Python
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.3333;0.3667;1" dur="9s" repeatCount="indefinite"/>
+  </text>
+  <text x="60" y="170" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="22" fill="#8be9fd" opacity="0">
+    Vue · React · 接口与性能优化
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3333;0.3667;0.6667;0.7;1" dur="9s" repeatCount="indefinite"/>
+  </text>
+  <text x="60" y="170" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="22" fill="#50fa7b" opacity="0">
+    Linux · Nginx · 把服务跑稳
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.6667;0.7;0.9667;1" dur="9s" repeatCount="indefinite"/>
+  </text>
 
-  <!-- 进度线：从左到右推进后循环 -->
-  <rect x="60" y="126" width="330" height="3" rx="1.5" fill="#21262d"/>
-  <rect x="60" y="126" width="0" height="3" rx="1.5" fill="url(#bar)">
-    <animate attributeName="width" values="0;330;330" keyTimes="0;0.8;1" dur="4s" repeatCount="indefinite"/>
-  </rect>
-
-  <text x="60" y="168" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#8b949e">全栈开发 · PHP · Vue · Node.js · Linux</text>
+  <!-- 底部流动波浪 -->
+  <g>
+    <path d="M0 232 Q112 207 225 232 T450 232 T675 232 T900 232 T1125 232 T1350 232 T1575 232 T1800 232" fill="none" stroke="url(#rainbow)" stroke-width="3" opacity="0.8"/>
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="6s" repeatCount="indefinite"/>
+  </g>
 </svg>
